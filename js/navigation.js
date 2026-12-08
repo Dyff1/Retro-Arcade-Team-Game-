@@ -15,6 +15,7 @@ const returnGame = () => {
             returnDescription(value.description)
             returnHighscore(value.highscores)
             returnImage(value.image)
+            returnSequel(value.sequel)
             console.log("-------------------------")          
         } else {
             return;
@@ -69,6 +70,10 @@ const returnHighscore = (highscore) => {
 const returnImage = (image) => {
     console.log("returns image in page load, from a file:")
     console.log(image)
+}
+
+const returnSequel = (sequel) => {
+    console.log(`sequel is: ${sequel}`)
 }
 
 returnGame()
