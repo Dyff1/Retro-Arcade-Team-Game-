@@ -1,5 +1,3 @@
-//brainstorm how to navigate games.js
-//userchoice could be filter later. if this filter active show these etc.
 let userChoice = "platformer"
 
 const returnGame = () => {
