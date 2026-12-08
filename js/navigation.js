@@ -10,6 +10,8 @@ const returnGame = () => {
             returnYear(value.year)
             returnDeveloper(value.developer)
             returnPlatforms(value.platforms)
+            returnMaxPlayers(value.maxPlayers)
+            returnMultiplayer(value.isMultiplayer)
             console.log("NEXT GAME:")          
         } else {
             return;
@@ -37,5 +39,17 @@ const returnPlatforms = (platform) => {
     let platformString = platform.toString()
     console.log(platformString)
 }
+
+const returnMaxPlayers = (maxplayer) => {
+    console.log(`maxplayer is: ${maxplayer}`)
+}
+
+const returnMultiplayer = (multiplayer => {
+    if (multiplayer === true) {
+        console.log("Game is multiplayer:" + " " + multiplayer)
+    } else {
+        console.log("Game is not multiplayer:"  + " " + multiplayer)
+    }
+})
 
 returnGame()
