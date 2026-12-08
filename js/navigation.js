@@ -14,6 +14,7 @@ const returnGame = () => {
             returnMultiplayer(value.isMultiplayer)
             returnDescription(value.description)
             returnHighscore(value.highscores)
+            returnImage(value.image)
             console.log("-------------------------")          
         } else {
             return;
@@ -63,6 +64,11 @@ const returnHighscore = (highscore) => {
     for(let i = 0; i < highscore.length; i++) {
         console.log(`PLAYER: ${highscore[i].player}, HIGHSCORE: ${highscore[i].score}`)
     }
+}
+
+const returnImage = (image) => {
+    console.log("returns image in page load, from a file:")
+    console.log(image)
 }
 
 returnGame()
