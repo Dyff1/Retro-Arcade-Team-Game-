@@ -61,7 +61,7 @@ const returnDescription = (description) => {
 const returnHighscore = (highscore) => {
     console.log("Highscores:")
     for(let i = 0; i < highscore.length; i++) {
-        console.log(highscore[i])
+        console.log(`PLAYER: ${highscore[i].player}, HIGHSCORE: ${highscore[i].score}`)
     }
 }
 
