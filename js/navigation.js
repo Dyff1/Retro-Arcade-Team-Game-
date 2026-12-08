@@ -4,11 +4,15 @@
 const returnGame = () => {
     Object.values(games).forEach((value) => {
         if (value.genre === "platformer"){
-            console.log(value.genre)
+            returnTitle(value.title)
         } else {
             return;
         }
     })
+}
+
+const returnTitle = (title) => {
+    console.log(title)
 }
 
 returnGame()
