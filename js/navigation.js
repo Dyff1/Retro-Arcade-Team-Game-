@@ -12,7 +12,9 @@ const returnGame = () => {
             returnPlatforms(value.platforms)
             returnMaxPlayers(value.maxPlayers)
             returnMultiplayer(value.isMultiplayer)
-            console.log("NEXT GAME:")          
+            returnDescription(value.description)
+            returnHighscore(value.highscores)
+            console.log("-------------------------")          
         } else {
             return;
         }
@@ -28,7 +30,7 @@ const returnGenre = (genre) => {
 }
 
 const returnYear = (year) => {
-    console.log(year)
+    console.log(`Release year is ${year}`)
 }
 
 const returnDeveloper = (developer) => {
@@ -51,5 +53,16 @@ const returnMultiplayer = (multiplayer => {
         console.log("Game is not multiplayer:"  + " " + multiplayer)
     }
 })
+
+const returnDescription = (description) => {
+    console.log(description)
+}
+
+const returnHighscore = (highscore) => {
+    console.log("Highscores:")
+    for(let i = 0; i < highscore.length; i++) {
+        console.log(highscore[i])
+    }
+}
 
 returnGame()
