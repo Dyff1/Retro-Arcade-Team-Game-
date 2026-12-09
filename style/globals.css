@@ -131,6 +131,12 @@ h1 {
     display: none;
 }
 
+.sidebar--open {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
 .filter {
     width: 75%;
     border: none;
