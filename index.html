@@ -5,31 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LOGO</title>
     <link rel="stylesheet" href="./style/globals.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="header">
-        <h1><a href="#" id="header-title" class="header__title">LOGO</a></h1>
+        <h1>
+            <a href="#" id="header-title" class="header__title">LOGO</a>
+        </h1>
     </header>
     
-    <div class="console">
+    <div id="console" class="console">
         <button id="sidebar-button" class="sidebar__button">Menu</button>
-        <aside class="sidebar">
-            <a id="home" href="#">Home</a>
-            <a href="./html/platformers.html">Platformers</a>
-            <a href="./html/puzzle.html">Puzzle</a>
-            <a href="./html/shooters.html">Shooters</a>
-            <a href="./html/about.html">About Us</a>
-        </aside>
-        <div class="cross__button"></div>
-        <button id="genre" class="filter"></button>
-        <button id="highscore" class="filter">button</button>
-        <button id="player-type" class="filter">button</button>
         <main class="screen">
-            <h2 id="page-title" class="page__title"></h2>
-            <div id="page-content" class="page__content"></div>
+            <aside class="sidebar">
+                <a id="home" href="#">Home</a>
+                <a href="./html/platformers.html">Platformers</a>
+                <a href="./html/puzzle.html">Puzzle</a>
+                <a href="./html/shooters.html">Shooters</a>
+                <a href="./html/about.html">About Us</a>
+            </aside>
+            <section id="main-content">
+            </section>
         </main>
-        <div class="circle"></div>
-        <div class="circle"></div>
+        <div class="cross__button"></div>
+        <button id="genre" class="filter">genre</button>
+        <button id="highscore" class="filter">highscore</button>
+        <button id="players" class="filter">players</button>
+        <div id="circle1" class="circle"></div>
+        <div id="circle2" class="circle"></div>
     </div>
     <footer class="footer">
         <a href="#" id="footer-content" class="footer__content">&copy; LOGO</a>
