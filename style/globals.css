@@ -135,6 +135,17 @@ h1 {
     display: flex;
     flex-direction: column;
     gap: 8px;
+    float: left;
+    margin-right: 24px;
+}
+
+.sidebar__link--active {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.sidebar--open + #main-content {
+    display: flow-root;
 }
 
 .filter {
