@@ -6,10 +6,9 @@
     --silver: #CDCDCD; /*header + main + footer*/
     --cherry-red: #A4074A; /*cirles*/
     --lime-moss: #95B128; /*screen-bg*/
-    --purple: #6F5FA8;
+    --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
-    
 }
 
 .silkscreen-regular {
