@@ -31,17 +31,17 @@ const team = [
     },
         {
         name: "Sydney",
-        nickName: "",
-        age: "",
+        nickName: "Syd",
+        age: "13",
         hobbies: [
-            {hobby: ""},
-            {hobby: ""},
-            {hobby: ""}
+            {hobby: "design"},
+            {hobby: "sleep"},
+            {hobby: "drawing"}
         ],
         favGame: [
-            {game: ""},
-            {game: ""},
-            {game: ""}
+            {game: "Death stranding"},
+            {game: "Division 2"},
+            {game: "Detroit: Become human"}
         ]
     },
         {
