@@ -43,20 +43,19 @@ body {
 }
 
 .header {
-    height: 20px;
-    margin-top: 8px;
+    margin-top: 15px;
+    margin-bottom: 8px;
 }
 
 h1 {
-    font-size: 1.8rem;
-    margin: 0;
-    padding: 45px;
+    font-size: 1rem;
+    margin: auto;
     text-align: center;
 
 }
 
 .header__title {
-    color: var(--charcoal);
+    color: var(--silver);
     text-decoration: none;
 }
 
@@ -69,20 +68,20 @@ h1 {
     border-bottom-right-radius: 50px;
     height: 90vh;
     margin: auto;
-    padding: 8px;
+    padding: 16px;
     width: 98%;
 }
 
 #console {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    grid-template-areas: "menu   menu . . . ."
-    "screen screen screen  screen  screen  screen"
-    "screen screen screen  screen  screen  screen"
-    "filter1 filter1 . . cross cross"
-    "filter2 filter2 . . cross cross"
-    "filter3 filter3 . . cross cross"
-    ". . . . . .";
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-areas: "menu   menu . . ."
+    "screen screen screen  screen  screen"
+    "screen screen screen  screen  screen"
+    "filter1 filter1 . cross cross"
+    "filter2 filter2 . cross cross"
+    "filter3 filter3 . cross cross"
+    ". . . . .";
 }
 
 .sidebar__button {
@@ -175,8 +174,9 @@ p {
     font-family: var(--font-collection);
     font-size: 0.7rem;
     padding: 3px;
+    text-align: center;
     text-decoration: none;
-    width: 75%;
+    width: 80%;
 }
 
 .footer {
@@ -188,6 +188,7 @@ p {
 
 .footer__content {
     font-family: var(--font-collection);
+    font-size: 0.5rem;
     text-decoration: none;
     color: var(--lime-moss);
 }
