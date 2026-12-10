@@ -5,6 +5,19 @@ userchoice is then the genre
 
 const userChoice = document.querySelector("title").textContent.toLowerCase()
 
+const mainContent = document.querySelector("#main-content");
+
+const pageTitle = document.createElement("h2");
+pageTitle.id = "page-title";
+pageTitle.classList.add("page__title", "center");
+pageTitle.textContent = `${userChoice}`;
+
+const pageContent = document.createElement("div");
+pageContent.id = "page-content";
+pageContent.classList.add("page__content");
+
+mainContent.append(pageTitle, pageContent);
+
 const returnGame = () => {
     Object.values(games).forEach((value) => {
         if (value.genre === userChoice){

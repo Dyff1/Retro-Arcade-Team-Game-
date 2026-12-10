@@ -11,6 +11,10 @@
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
 }
 
+.center {
+    text-align: center;
+}
+
 .silkscreen-regular {
   font-family: "silkscreen", sans-serif;
   font-weight: 400;
@@ -46,7 +50,6 @@ h1 {
     margin: 0;
     padding: 45px;
     text-align: center;
-
 }
 
 .header__title {
@@ -124,6 +127,8 @@ h1 {
     border-top-left-radius: 15px;
     border-bottom-left-radius: 15px;
     border-bottom-right-radius: 50px;
+    animation-name: pageLoad;
+    animation-duration: 3s;
 }
 
 .sidebar {
@@ -174,4 +179,9 @@ h1 {
     font-family: var(--font-collection);
     text-decoration: none;
     color: var(--lime-moss);
+}
+
+@keyframes pageLoad {
+    from {background-color: #000;}
+    to {background-color: var(--lime-moss);}
 }
