@@ -16,17 +16,17 @@ const team = [
     },
     {
         name: "Eetu",
-        nickName: "",
-        age: "",
+        nickName: "Eetu",
+        age: "20",
         hobbies: [
-            {hobby: ""},
-            {hobby: ""},
-            {hobby: ""}
+            {hobby: "Guitar"},
+            {hobby: "Running"},
+            {hobby: "Video games"}
         ],
         favGame: [
-            {game: ""},
-            {game: ""},
-            {game: ""}
+            {game: "Terraria"},
+            {game: "Rainbow Six Siege"},
+            {game: "Red Dead Redemption 2"}
         ]
     },
         {
