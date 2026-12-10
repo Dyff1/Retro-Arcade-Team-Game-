@@ -132,6 +132,7 @@ h1 {
     border-bottom-right-radius: 50px;
     animation-name: pageLoad;
     animation-duration: 3s;
+    overflow-y: auto;
 }
 
 #page-title {
@@ -226,4 +227,33 @@ p {
 }
 
 
+}
+
+.page__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.game-card {
+    border: solid 3px var(--olive-leaf);
+    border-radius: 8px;
+    color: var(--olive-leaf);
+    padding: 12px;
+}
+
+.game-card__image {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+}
+
+.game-card__title,
+.game-card h4 {
+    text-align: center;
+}
+
+.game-card ol {
+    margin: 0 auto;
+    width: fit-content;
 }
