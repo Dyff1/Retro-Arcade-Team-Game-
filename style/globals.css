@@ -6,10 +6,9 @@
     --silver: #CDCDCD; /*header + main + footer*/
     --cherry-red: #A4074A; /*cirles*/
     --lime-moss: #95B128; /*screen-bg*/
-    --purple: #6F5FA8;
+    --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
-    
 }
 
 .silkscreen-regular {
@@ -29,7 +28,7 @@
 }
 
 html {
-    height: 100vh;
+    height: 100vh
 }
 
 body {
@@ -102,15 +101,15 @@ h1 {
     grid-area: circle2;
 }
 
-#genre {
+#platformers-button {
     grid-area: filter1;
 }
 
-#highscore {
+#puzzle-button {
     grid-area: filter2;
 }
 
-#players {
+#shooters-button {
     grid-area: filter3;
 }
 
@@ -150,21 +149,19 @@ h1 {
 
 .filter {
     width: 75%;
+}
+
+.genre__button {
+    background-color: var(--purple);
     border: none;
     border-radius: 50px;
+    color: white;
     font-family: var(--font-collection);
     font-size: 0.7rem;
-    background-color: var(--purple);
-    color: white;
     padding: 3px;
+    text-decoration: none;
+    width: 75%;
 }
-
-.circle {
-    display: hidden;
-}
-
-
-
 
 
 
