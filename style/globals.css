@@ -47,9 +47,11 @@ body {
 }
 
 h1 {
+    font-size: 1.8rem;
     margin: 0;
     padding: 45px;
     text-align: center;
+
 }
 
 .header__title {
@@ -131,6 +133,15 @@ h1 {
     animation-duration: 3s;
 }
 
+#page-title {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#p {
+    text-align: center;
+}
+
 .sidebar {
     display: none;
 }
@@ -150,10 +161,6 @@ h1 {
 
 .sidebar--open + #main-content {
     display: flow-root;
-}
-
-.filter {
-    width: 75%;
 }
 
 .genre__button {
