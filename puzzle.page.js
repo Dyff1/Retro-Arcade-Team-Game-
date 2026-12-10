@@ -48,7 +48,7 @@ const games = [
     maxPlayers: 1,
     isMultiplayer: false,
     description:
-      "Sonic the Hedgehog stars a blue hedgehog who can run at incredible speed. Players race through loops, springs and ramps while collecting golden rings that protect Sonic from damage. The goal is to stop the evil Dr. Robotnik, who is turning animals into robots. The game was Sega's answer to Mario and became the company's mascot.",
+      "Sonic the Hedgehog stars a blue hedgehog who can run at incredible speed. Players race through loops, springs and ramps while collecting golden rings that protect Sonic from damage. The goal is to stop the evil Dr. Robotnik, who is turning animals into robots. The lemmingsGame was Sega's answer to Mario and became the company's mascot.",
     highscores: [
       { player: "GOTTAGOFAST", score: 145600 },
       { player: "RINGRUNNER", score: 98200 },
@@ -107,7 +107,7 @@ const games = [
     maxPlayers: 2,
     isMultiplayer: true,
     description:
-      "In Asteroids the player pilots a small triangular spaceship in a field of floating space rocks. Shooting a large asteroid breaks it into smaller and faster pieces, and flying saucers appear to shoot back. The ship can rotate, thrust and jump into hyperspace as a last escape. Its glowing vector graphics and simple physics made it Atari's best-selling arcade game.",
+      "In Asteroids the player pilots a small triangular spaceship in a field of floating space rocks. Shooting a large asteroid breaks it into smaller and faster pieces, and flying saucers appear to shoot back. The ship can rotate, thrust and jump into hyperspace as a last escape. Its glowing vector graphics and simple physics made it Atari's best-selling arcade lemmingsGame.",
     highscores: [
       { player: "ROCKSMASH", score: 54300 },
       { player: "HYPERSPACE", score: 131780 },
@@ -127,7 +127,7 @@ const games = [
     maxPlayers: 2,
     isMultiplayer: true,
     description:
-      "Tetris was created by Alexey Pajitnov in the Soviet Union. Shapes made of four blocks, called tetrominoes, fall from the top of the screen. The player rotates and moves them to build complete horizontal lines, which then disappear. The game speeds up as you level up, and it ends when the blocks reach the top. Its Game Boy version became one of the best-selling games ever.",
+      "Tetris was created by Alexey Pajitnov in the Soviet Union. Shapes made of four blocks, called tetrominoes, fall from the top of the screen. The player rotates and moves them to build complete horizontal lines, which then disappear. The lemmingsGame speeds up as you level up, and it ends when the blocks reach the top. Its Game Boy version became one of the best-selling games ever.",
     highscores: [
       { player: "LINECLEAR", score: 999999 },
       { player: "TSPIN", score: 452100 },
@@ -146,7 +146,7 @@ const games = [
     maxPlayers: 2,
     isMultiplayer: true,
     description:
-      "In Lemmings a crowd of small green-haired creatures walks blindly forward, straight into traps and off cliffs. The player cannot control them directly, but can give single lemmings skills such as digging, building stairs, blocking or floating with an umbrella. The goal of each level is to guide enough lemmings safely to the exit. The game has no points, only rescued lemmings.",
+      "In Lemmings a crowd of small green-haired creatures walks blindly forward, straight into traps and off cliffs. The player cannot control them directly, but can give single lemmings skills such as digging, building stairs, blocking or floating with an umbrella. The goal of each level is to guide enough lemmings safely to the exit. The lemmingsGame has no points, only rescued lemmings.",
     highscores: [],
     image: "images/lemmings.jpg",
     sequel: "Lemmings 2: The Tribes"
@@ -177,31 +177,90 @@ const games = [
 
 
 
-const game = games[0];
+const tetrisGame = games[6];
 
-document.getElementById("tetris-title").textContent = game.title;
-document.getElementById("tetris-year").textContent = "Year: " + game.year;
-document.getElementById("tetris-dev").textContent = "Developer: " + game.developer;
-document.getElementById("tetris-desc").textContent = game.description;
-document.getElementById("tetris-platforms").textContent = "Platforms: " + game.platforms.join(", ");
+document.getElementById("tetris-title").textContent = tetrisGame.title;
+document.getElementById("tetris-year").textContent = "Year: " + tetrisGame.year;
+document.getElementById("tetris-dev").textContent = "Developer: " + tetrisGame.developer;
+document.getElementById("tetris-desc").textContent = tetrisGame.description;
+document.getElementById("tetris-platforms").textContent = "Platforms: " + tetrisGame.platforms.join(", ");
 
-  if (game.sequel === null) {
+  if (tetrisGame.sequel === null) {
   document.getElementById("tetris-sequel").textContent = "Sequel: None";
 } else {
-  document.getElementById("tetris-sequel").textContent = "Sequel: " + game.sequel;
+  document.getElementById("tetris-sequel").textContent = "Sequel: " + tetrisGame.sequel;
 }
 
-if (game.highscores.length === 0) {
+if (tetrisGame.highscores.length === 0) {
   document.getElementById("tetris-highscore").textContent = "Highest score: No highscore";
 } else {
   
-  let highest = game.highscores[0];
+  let highest = tetrisGame.highscores[0];
 
-  for (let i = 1; i < game.highscores.length; i++) {
-    if (game.highscores[i].score > highest.score) {
-      highest = game.highscores[i];
+  for (let i = 1; i < tetrisGame.highscores.length; i++) {
+    if (tetrisGame.highscores[i].score > highest.score) {
+      highest = tetrisGame.highscores[i];
     }
   }
 
   document.getElementById("tetris-highscore").textContent = "Highest score: " + highest.player + " - " + highest.score;
+}
+
+
+const lemmingsGame = games[7];
+
+document.getElementById("lemmings-title").textContent = lemmingsGame.title;
+document.getElementById("lemmings-year").textContent = "Year: " + lemmingsGame.year;
+document.getElementById("lemmings-dev").textContent = "Developer: " + lemmingsGame.developer;
+document.getElementById("lemmings-desc").textContent = lemmingsGame.description;
+document.getElementById("lemmings-platforms").textContent = "Platforms: " + lemmingsGame.platforms.join(", ");
+
+  if (lemmingsGame.sequel === null) {
+  document.getElementById("lemmings-sequel").textContent = "Sequel: None";
+} else {
+  document.getElementById("lemmings-sequel").textContent = "Sequel: " + lemmingsGame.sequel;
+}
+
+if (lemmingsGame.highscores.length === 0) {
+  document.getElementById("lemmings-highscore").textContent = "Highest score: No highscore";
+} else {
+  
+  let highest = lemmingsGame.highscores[0];
+
+  for (let i = 1; i < lemmingsGame.highscores.length; i++) {
+    if (lemmingsGame.highscores[i].score > highest.score) {
+      highest = lemmingsGame.highscores[i];
+    }
+  }
+
+  document.getElementById("lemmings-highscore").textContent = "Highest score: " + highest.player + " - " + highest.score;
+}
+
+const bobbleGame = games[8];
+
+document.getElementById("bobble-title").textContent = bobbleGame.title;
+document.getElementById("bobble-year").textContent = "Year: " + bobbleGame.year;
+document.getElementById("bobble-dev").textContent = "Developer: " + bobbleGame.developer;
+document.getElementById("bobble-desc").textContent = bobbleGame.description;
+document.getElementById("bobble-platforms").textContent = "Platforms: " + bobbleGame.platforms.join(", ");
+
+  if (bobbleGame.sequel === null) {
+  document.getElementById("bobble-sequel").textContent = "Sequel: None";
+} else {
+  document.getElementById("bobble-sequel").textContent = "Sequel: " + bobbleGame.sequel;
+}
+
+if (bobbleGame.highscores.length === 0) {
+  document.getElementById("bobble-highscore").textContent = "Highest score: No highscore";
+} else {
+  
+  let highest = bobbleGame.highscores[0];
+
+  for (let i = 1; i < bobbleGame.highscores.length; i++) {
+    if (bobbleGame.highscores[i].score > highest.score) {
+      highest = bobbleGame.highscores[i];
+    }
+  }
+
+  document.getElementById("bobble-highscore").textContent = "Highest score: " + highest.player + " - " + highest.score;
 }
