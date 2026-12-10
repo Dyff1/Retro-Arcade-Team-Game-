@@ -1,3 +1,177 @@
 :root {
-    
+
+    --ink-black: #10121F; /*cross-button*/
+    --deep-navy: #1f245c; /*bg color*/
+    --charcoal: #565660; /* accent color*/
+    --silver: #CDCDCD; /*header + main + footer*/
+    --cherry-red: #A4074A; /*cirles*/
+    --lime-moss: #95B128; /*screen-bg*/
+    --purple: #6F5FA8; /*button color*/
+
+    --font-collection: "silkscreen", 'Courier New', Courier, monospace;
+}
+
+.silkscreen-regular {
+  font-family: "silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.silkscreen-bold {
+  font-family: "silkscreen bold", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100vh
+}
+
+body {
+    background-color: var(--deep-navy);
+    font-family: "silkscreen", 'Courier New', Courier, monospace;
+    margin: 0;
+}
+
+.header {
+    height: 20px;
+    margin-top: 8px;
+}
+
+h1 {
+    margin: 0;
+    padding: 45px;
+    text-align: center;
+
+}
+
+.header__title {
+    color: var(--charcoal);
+    text-decoration: none;
+}
+
+.console {
+    align-items: center;
+    background-color: var(--silver);
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 50px;
+    height: 90vh;
+    margin: auto;
+    padding: 8px;
+    width: 98%;
+}
+
+#console {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas: "menu   menu . . . ."
+    "screen screen screen  screen  screen  screen"
+    "screen screen screen  screen  screen  screen"
+    "filter1 filter1 . . cross cross"
+    "filter2 filter2 . . cross cross"
+    "filter3 filter3 . . cross cross"
+    ". . . . . .";
+}
+
+.sidebar__button {
+    background-color: var(--silver);
+    border: solid 2px var(--charcoal);
+    border-radius: 4px;
+    color: var(--charcoal);
+    font-family: var(--font-collection);
+    grid-area: menu;
+    justify-self: start;
+}
+
+.cross__button {
+    grid-area: cross;
+}
+
+#circle1 {
+    grid-area: circle1;
+}
+
+#circle2 {
+    grid-area: circle2;
+}
+
+#platformers-button {
+    grid-area: filter1;
+}
+
+#puzzle-button {
+    grid-area: filter2;
+}
+
+#shooters-button {
+    grid-area: filter3;
+}
+
+.screen {
+    grid-area: screen;
+    margin: auto;
+    border: solid 12px var(--charcoal);
+    background-color: var(--lime-moss);
+    height: 55vh;
+    width: 90%;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 50px;
+}
+
+.sidebar {
+    display: none;
+}
+
+.sidebar--open {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    float: left;
+    margin-right: 24px;
+}
+
+.sidebar__link--active {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.sidebar--open + #main-content {
+    display: flow-root;
+}
+
+.filter {
+    width: 75%;
+}
+
+.genre__button {
+    background-color: var(--purple);
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-family: var(--font-collection);
+    font-size: 0.7rem;
+    padding: 3px;
+    text-decoration: none;
+    width: 75%;
+}
+
+.footer {
+    height: 15px;
+    text-align: center;
+    padding: 2px;
+}
+
+
+.footer__content {
+    font-family: var(--font-collection);
+    text-decoration: none;
+    color: var(--lime-moss);
 }

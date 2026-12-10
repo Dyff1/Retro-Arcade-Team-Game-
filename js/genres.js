@@ -2,7 +2,6 @@
 SUDO CODE
 userChoice is querySelector html page so do check what page maybe by id
 then if check for userchoice page
-
 */
 
 let userChoice = "shooter"
