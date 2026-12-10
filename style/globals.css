@@ -126,10 +126,6 @@ h1 {
     border-bottom-right-radius: 50px;
 }
 
-.sidebar {
-    display: none;
-}
-
 .genre__button {
     background-color: var(--purple);
     border: none;
