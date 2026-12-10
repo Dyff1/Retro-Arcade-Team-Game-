@@ -1,0 +1,76 @@
+const team = [
+    {
+        name: "Fatima",
+        nickName: "Tima",
+        age: "31",
+        hobbies: [
+            {hobby: "being creative,"},
+            {hobby: "be with friends"},
+            {hobby: "and play games"}
+        ],
+        favGame: [
+            {game: "Infinity Nikki"},
+            {game: "Kingdom Hearts ll"},
+            {game: "Split Fiction"}
+        ]
+    },
+    {
+        name: "Eetu",
+        nickName: "",
+        age: "",
+        hobbies: [
+            {hobby: ""},
+            {hobby: ""},
+            {hobby: ""}
+        ],
+        favGame: [
+            {game: ""},
+            {game: ""},
+            {game: ""}
+        ]
+    },
+        {
+        name: "Sydney",
+        nickName: "",
+        age: "",
+        hobbies: [
+            {hobby: ""},
+            {hobby: ""},
+            {hobby: ""}
+        ],
+        favGame: [
+            {game: ""},
+            {game: ""},
+            {game: ""}
+        ]
+    },
+        {
+        name: "Maximillian",
+        nickName: "",
+        age: "",
+        hobbies: [
+            {hobby: ""},
+            {hobby: ""},
+            {hobby: ""}
+        ],
+        favGame: [
+            {game: ""},
+            {game: ""},
+            {game: ""}
+        ]
+    },
+        {
+        name: "Henric",
+        nickName: "",
+        age: "",
+        hobbies: [
+            {hobby: ""},
+            {hobby: ""},
+            {hobby: ""}
+        ],
+        favGame: [
+            {game: ""},
+            {game: ""},
+            {game: ""}
+        ]
+    }];
