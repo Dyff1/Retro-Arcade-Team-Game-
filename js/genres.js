@@ -1,4 +1,9 @@
-let userChoice = "shooter"
+/* 
+check what page in currently because genres js call into all genres
+userchoice is then the genre
+*/
+
+const userChoice = document.querySelector("title").textContent.toLowerCase()
 
 const returnGame = () => {
     Object.values(games).forEach((value) => {
