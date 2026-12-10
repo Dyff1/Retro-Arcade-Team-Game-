@@ -1,10 +1,9 @@
 /* 
-SUDO CODE
-userChoice is querySelector html page so do check what page maybe by id
-then if check for userchoice page
+check what page in currently because genres js call into all genres
+userchoice is then the genre
 */
 
-let userChoice = "shooter"
+const userChoice = document.querySelector("title").textContent.toLowerCase()
 
 const returnGame = () => {
     Object.values(games).forEach((value) => {
