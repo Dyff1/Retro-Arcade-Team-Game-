@@ -78,9 +78,9 @@ h1 {
     grid-template-areas: "menu   menu . . ."
     "screen screen screen  screen  screen"
     "screen screen screen  screen  screen"
-    "filter1 filter1 . cross cross"
-    "filter2 filter2 . cross cross"
-    "filter3 filter3 . cross cross"
+    "platformers platformers . cross cross"
+    "puzzle puzzle . cross cross"
+    "shooters shooters . cross cross"
     ". . . . .";
 }
 
