@@ -6,6 +6,7 @@
     --silver: #CDCDCD; /*header + main + footer*/
     --cherry-red: #A4074A; /*cirles*/
     --lime-moss: #95B128; /*screen-bg*/
+    --olive-leaf: #485414; /*screen-font-color*/
     --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
@@ -124,6 +125,7 @@ h1 {
     border: solid 12px var(--charcoal);
     background-color: var(--lime-moss);
     height: 55vh;
+    padding: 16px;
     width: 90%;
     border-top-right-radius: 15px;
     border-top-left-radius: 15px;
@@ -134,11 +136,13 @@ h1 {
 }
 
 #page-title {
+    color: var(--olive-leaf);
     font-size: 1.5rem;
     text-align: center;
 }
 
-#p {
+p {
+    color: var(--olive-leaf);
     text-align: center;
 }
 
