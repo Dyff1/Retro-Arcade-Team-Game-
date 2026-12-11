@@ -80,9 +80,9 @@ h1 {
     grid-template-areas: "menu   menu . . ."
     "screen screen screen  screen  screen"
     "screen screen screen  screen  screen"
-    "platformers platformers . cross cross"
-    "puzzle puzzle . cross cross"
-    "shooters shooters . cross cross"
+    "buttonA buttonA . . cross"
+    "buttonB buttonB . . cross"
+    "buttonC buttonC . . cross"
     ". . . . .";
 }
 
@@ -108,16 +108,16 @@ h1 {
     grid-area: circle2;
 }
 
-#platformers-button {
-    grid-area: platformers;
+#button-a {
+    grid-area: buttonA;
 }
 
-#puzzle-button {
-    grid-area: puzzle;
+#button-b {
+    grid-area: buttonB;
 }
 
-#shooters-button {
-    grid-area: shooters;
+#button-c {
+    grid-area: buttonC;
 }
 
 .screen {
@@ -169,7 +169,7 @@ p {
     display: flow-root;
 }
 
-.genre__button {
+.console__button {
     background-color: var(--purple);
     border: none;
     border-radius: 50px;
@@ -251,9 +251,9 @@ p {
     grid-template-areas: ". menu . . . . . ."
     ". screen screen screen screen  screen screen ."
     ". screen screen screen screen  screen screen ."
-    "platformers . . . . . . cross"
-    "puzzle . . . . . . cross"
-    "shooters . . . . . . cross"
+    "buttonA . . . . . . cross"
+    "buttonB . . . . . . cross"
+    "buttonC . . . . . . cross"
     ". . . . . . . .";
 }
 }
