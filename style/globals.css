@@ -226,6 +226,20 @@ p {
     width: fit-content;
 }
 
+.game-card__button {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+}
+
+.game-card--active,
+.game-card--active p {
+    background-color: var(--olive-leaf);
+    color: var(--lime-moss);
+}
+
 @keyframes pageLoad {
     from {background-color: #000;}
     to {background-color: var(--lime-moss);}
