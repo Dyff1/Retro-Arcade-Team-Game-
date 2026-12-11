@@ -10,6 +10,8 @@
     --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
+
+    --font-size-small: 0.8rem;
 }
 
 .center {
@@ -132,6 +134,7 @@ h1 {
     border-bottom-right-radius: 50px;
     animation-name: pageLoad;
     animation-duration: 3s;
+    overflow-y: auto;
 }
 
 #page-title {
@@ -193,13 +196,42 @@ p {
     color: var(--lime-moss);
 }
 
+.page__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.game-card {
+    border: solid 3px var(--olive-leaf);
+    border-radius: 8px;
+    color: var(--olive-leaf);
+    padding: 12px;
+    overflow-wrap: break-word;
+}
+
+.game-card__image {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+}
+
+.game-card__title,
+.game-card h4 {
+    text-align: center;
+}
+
+.game-card ol {
+    margin: 0 auto;
+    width: fit-content;
+}
+
 @keyframes pageLoad {
     from {background-color: #000;}
     to {background-color: var(--lime-moss);}
 }
 
 @media screen and (min-width: 768px ) {
-    
     .console {
     align-items: center;
     background-color: var(--silver);
@@ -224,6 +256,29 @@ p {
     "shooters . . . . . . cross"
     ". . . . . . . .";
 }
+}
 
+@media screen and (max-width: 768px) {
+    .sidebar {
+    margin-right: 4px;
+    }
 
+    a {
+        font-size: var(--font-size-small);
+    }
+
+    ol{
+        padding: 0 0 0 15px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .sidebar--open {
+        float: none;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
 }

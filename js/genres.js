@@ -18,9 +18,57 @@ pageContent.classList.add("page__content");
 
 mainContent.append(pageTitle, pageContent);
 
+const createGameCard = (game) => {
+    const card = document.createElement("article");
+    card.classList.add("game-card");
+
+    const image = document.createElement("img");
+    image.classList.add("game-card__image");
+    image.src = `../${game.image}`;
+    image.alt = game.title;
+
+    const title = document.createElement("h3");
+    title.classList.add("game-card__title");
+    title.textContent = game.title;
+
+    const details = document.createElement("p");
+    details.textContent = `${game.year} - ${game.developer} - ${game.platforms.join(", ")}`;
+
+    const players = document.createElement("p");
+    players.textContent = `Players: ${game.maxPlayers} - Multiplayer: ${game.isMultiplayer ? "Yes" : "No"}`;
+
+    const description = document.createElement("p");
+    description.textContent = game.description;
+
+    const highscoreTitle = document.createElement("h4");
+    highscoreTitle.textContent = "Highscores";
+
+    const highscoreList = document.createElement("ol");
+    const sortedScores = [...game.highscores].sort((a, b) => b.score - a.score);
+
+    sortedScores.forEach((highscore) => {
+        const item = document.createElement("li");
+        item.textContent = `${highscore.player}: ${highscore.score}`;
+        highscoreList.append(item);
+    });
+
+    if (sortedScores.length === 0) {
+        const item = document.createElement("li");
+        item.textContent = "No highscores";
+        highscoreList.append(item);
+    }
+
+    const sequel = document.createElement("p");
+    sequel.textContent = `Sequel: ${game.sequel || "None"}`;
+
+    card.append(image, title, details, players, description, highscoreTitle, highscoreList, sequel);
+    return card;
+};
+
 const returnGame = () => {
     Object.values(games).forEach((value) => {
         if (value.genre === userChoice){
+            pageContent.append(createGameCard(value));
             returnTitle(value.title)
             returnGenre(value.genre)
             returnYear(value.year)
