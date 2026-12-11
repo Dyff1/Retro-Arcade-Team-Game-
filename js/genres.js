@@ -18,6 +18,40 @@ pageContent.classList.add("page__content");
 
 mainContent.append(pageTitle, pageContent);
 
+const welcomeMessage = document.createElement("p");
+welcomeMessage.id = "welcome-message";
+welcomeMessage.textContent = `Welcome! Pick a ${userChoice} game to read more about it.`;
+pageTitle.after(welcomeMessage);
+
+let activeCard = null;
+
+const closeCard = (card) => {
+    card.classList.remove("game-card--active");
+    card.querySelector(".game-card__details").hidden = true;
+    card.querySelector(".game-card__button").setAttribute("aria-expanded", "false");
+};
+
+const openCard = (card) => {
+    card.classList.add("game-card--active");
+    card.querySelector(".game-card__details").hidden = false;
+    card.querySelector(".game-card__button").setAttribute("aria-expanded", "true");
+};
+
+const toggleCard = (card) => {
+    if (activeCard === card) {
+        closeCard(card);
+        activeCard = null;
+        welcomeMessage.hidden = false;
+    } else {
+        if (activeCard) {
+            closeCard(activeCard);
+        }
+        openCard(card);
+        activeCard = card;
+        welcomeMessage.hidden = true;
+    }
+};
+
 const createGameCard = (game) => {
     const card = document.createElement("article");
     card.classList.add("game-card");
@@ -29,7 +63,14 @@ const createGameCard = (game) => {
 
     const title = document.createElement("h3");
     title.classList.add("game-card__title");
-    title.textContent = game.title;
+
+    const titleButton = document.createElement("button");
+    titleButton.type = "button";
+    titleButton.classList.add("game-card__button");
+    titleButton.textContent = game.title;
+    titleButton.setAttribute("aria-expanded", "false");
+    titleButton.addEventListener("click", () => toggleCard(card));
+    title.append(titleButton);
 
     const details = document.createElement("p");
     details.textContent = `${game.year} - ${game.developer} - ${game.platforms.join(", ")}`;
@@ -61,7 +102,12 @@ const createGameCard = (game) => {
     const sequel = document.createElement("p");
     sequel.textContent = `Sequel: ${game.sequel || "None"}`;
 
-    card.append(image, title, details, players, description, highscoreTitle, highscoreList, sequel);
+    const cardDetails = document.createElement("div");
+    cardDetails.classList.add("game-card__details");
+    cardDetails.hidden = true;
+    cardDetails.append(details, players, description, highscoreTitle, highscoreList, sequel);
+
+    card.append(image, title, cardDetails);
     return card;
 };
 
