@@ -137,6 +137,10 @@ h1 {
     overflow-y: auto;
 }
 
+.screen::-webkit-scrollbar {
+    display: none;
+}
+
 #page-title {
     color: var(--olive-leaf);
     font-size: 1.5rem;
