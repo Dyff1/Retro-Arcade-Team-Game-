@@ -46,17 +46,17 @@ const team = [
     },
         {
         name: "Maximillian",
-        nickName: "",
-        age: "",
+        nickName: "Max",
+        age: "27",
         hobbies: [
-            {hobby: ""},
-            {hobby: ""},
-            {hobby: ""}
+            {hobby: "Travelling"},
+            {hobby: "Learning new languages"},
+            {hobby: "Coding"}
         ],
         favGame: [
-            {game: ""},
-            {game: ""},
-            {game: ""}
+            {game: "GTA VI"},
+            {game: "Detroit: Become Human"},
+            {game: "Clair Obscur: Expedition 33"}
         ]
     },
         {
