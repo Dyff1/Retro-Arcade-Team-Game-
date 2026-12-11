@@ -261,7 +261,12 @@ p {
     .sidebar {
     margin-right: 4px;
     }
+
     a {
         font-size: var(--font-size-small);
+    }
+
+    ol{
+        padding: 0 0 0 15px;
     }
 }
