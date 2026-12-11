@@ -10,6 +10,8 @@
     --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
+
+    --font-size-small: 0.8rem;
 }
 
 .center {
@@ -194,41 +196,6 @@ p {
     color: var(--lime-moss);
 }
 
-@keyframes pageLoad {
-    from {background-color: #000;}
-    to {background-color: var(--lime-moss);}
-}
-
-@media screen and (min-width: 768px ) {
-    
-    .console {
-    align-items: center;
-    background-color: var(--silver);
-    border-top-right-radius: 15px;
-    border-top-left-radius: 15px;
-    border-bottom-left-radius: 15px;
-    border-bottom-right-radius: 50px;
-    height: 90vh;
-    margin: auto;
-    padding: 16px;
-    width: 90%;
-}
-    
-    #console {
-    display: grid;
-    grid-template-columns: repeat(8, 1fr);
-    grid-template-areas: ". menu . . . . . ."
-    ". screen screen screen screen  screen screen ."
-    ". screen screen screen screen  screen screen ."
-    "platformers . . . . . . cross"
-    "puzzle . . . . . . cross"
-    "shooters . . . . . . cross"
-    ". . . . . . . .";
-}
-
-
-}
-
 .page__content {
     display: flex;
     flex-direction: column;
@@ -256,4 +223,45 @@ p {
 .game-card ol {
     margin: 0 auto;
     width: fit-content;
+}
+
+@keyframes pageLoad {
+    from {background-color: #000;}
+    to {background-color: var(--lime-moss);}
+}
+
+@media screen and (min-width: 768px ) {
+    .console {
+    align-items: center;
+    background-color: var(--silver);
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 50px;
+    height: 90vh;
+    margin: auto;
+    padding: 16px;
+    width: 90%;
+}
+    
+    #console {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-areas: ". menu . . . . . ."
+    ". screen screen screen screen  screen screen ."
+    ". screen screen screen screen  screen screen ."
+    "platformers . . . . . . cross"
+    "puzzle . . . . . . cross"
+    "shooters . . . . . . cross"
+    ". . . . . . . .";
+}
+}
+
+@media screen and (max-width: 768px) {
+    .sidebar {
+    margin-right: 4px;
+    }
+    a {
+        font-size: var(--font-size-small);
+    }
 }
