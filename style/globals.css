@@ -240,6 +240,7 @@ p {
     border-radius: 8px;
     color: var(--olive-leaf);
     padding: 12px;
+    overflow-wrap: break-word;
 }
 
 .game-card__image {
@@ -256,4 +257,15 @@ p {
 .game-card ol {
     margin: 0 auto;
     width: fit-content;
+}
+
+@media screen and (max-width: 767px) {
+    .sidebar--open {
+        float: none;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
 }
