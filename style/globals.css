@@ -282,3 +282,28 @@ p {
         margin-bottom: 16px;
     }
 }
+
+@media screen and (min-width: 768px) {
+    .screen {
+        display: grid;
+    }
+
+    .sidebar--open,
+    #main-content {
+        grid-area: 1 / 1;
+    }
+
+    .sidebar--open {
+        align-self: start;
+        background-color: var(--lime-moss);
+        border: solid 3px var(--olive-leaf);
+        border-radius: 8px;
+        float: none;
+        justify-self: start;
+        margin-right: 0;
+        padding: 16px;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+    }
+}
