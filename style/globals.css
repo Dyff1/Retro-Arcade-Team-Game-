@@ -185,21 +185,6 @@ p {
     text-decoration: none;
     width: 80%;
 }
-
-.footer {
-    height: 15px;
-    text-align: center;
-    padding: 2px;
-}
-
-
-.footer__content {
-    font-family: var(--font-collection);
-    font-size: 0.5rem;
-    text-decoration: none;
-    color: var(--lime-moss);
-}
-
 .page__content {
     display: flex;
     flex-direction: column;
