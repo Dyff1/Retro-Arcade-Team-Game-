@@ -10,6 +10,8 @@
     --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
+
+    --font-size-small: 0.8rem;
 }
 
 .center {
@@ -78,9 +80,9 @@ h1 {
     grid-template-areas: "menu   menu . . ."
     "screen screen screen  screen  screen"
     "screen screen screen  screen  screen"
-    "filter1 filter1 . cross cross"
-    "filter2 filter2 . cross cross"
-    "filter3 filter3 . cross cross"
+    "platformers platformers . cross cross"
+    "puzzle puzzle . cross cross"
+    "shooters shooters . cross cross"
     ". . . . .";
 }
 
@@ -107,15 +109,15 @@ h1 {
 }
 
 #platformers-button {
-    grid-area: filter1;
+    grid-area: platformers;
 }
 
 #puzzle-button {
-    grid-area: filter2;
+    grid-area: puzzle;
 }
 
 #shooters-button {
-    grid-area: filter3;
+    grid-area: shooters;
 }
 
 .screen {
@@ -132,6 +134,7 @@ h1 {
     border-bottom-right-radius: 50px;
     animation-name: pageLoad;
     animation-duration: 3s;
+    overflow-y: auto;
 }
 
 #page-title {
@@ -193,7 +196,89 @@ p {
     color: var(--lime-moss);
 }
 
+.page__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.game-card {
+    border: solid 3px var(--olive-leaf);
+    border-radius: 8px;
+    color: var(--olive-leaf);
+    padding: 12px;
+    overflow-wrap: break-word;
+}
+
+.game-card__image {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+}
+
+.game-card__title,
+.game-card h4 {
+    text-align: center;
+}
+
+.game-card ol {
+    margin: 0 auto;
+    width: fit-content;
+}
+
 @keyframes pageLoad {
     from {background-color: #000;}
     to {background-color: var(--lime-moss);}
+}
+
+@media screen and (min-width: 768px ) {
+    .console {
+    align-items: center;
+    background-color: var(--silver);
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 50px;
+    height: 90vh;
+    margin: auto;
+    padding: 16px;
+    width: 90%;
+}
+    
+    #console {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-areas: ". menu . . . . . ."
+    ". screen screen screen screen  screen screen ."
+    ". screen screen screen screen  screen screen ."
+    "platformers . . . . . . cross"
+    "puzzle . . . . . . cross"
+    "shooters . . . . . . cross"
+    ". . . . . . . .";
+}
+}
+
+@media screen and (max-width: 768px) {
+    .sidebar {
+    margin-right: 4px;
+    }
+
+    a {
+        font-size: var(--font-size-small);
+    }
+
+    ol{
+        padding: 0 0 0 15px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .sidebar--open {
+        float: none;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
 }
