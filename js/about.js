@@ -10,8 +10,8 @@ aboutIntro.textContent = "We are the team behind Retro Arcade. Here is a little 
 
 const memberAvatars = {
   Fatima: "avatar1.svg",
-  Eetu: "avatar2.svg",
-  Sydney: "avatar3.svg",
+  Eetu: "avatar3.svg",
+  Sydney: "avatar2.svg",
   Maximillian: "avatar4.svg",
   Henric: "avatar5.svg",
 };
