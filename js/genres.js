@@ -54,7 +54,7 @@ const toggleCard = (card) => {
 const createGameCard = (game) => {
     const card = document.createElement("article");
     card.classList.add("game-card");
-
+    
     const image = document.createElement("img");
     image.classList.add("game-card__image");
     image.src = `../${game.image}`;
@@ -199,6 +199,15 @@ buttonTargetA.addEventListener("click", (event) => {
     Object.values(games).forEach((value) => {
             if (value.genre === userChoice){
                 console.log(value.isMultiplayer)
+                if (value.isMultiplayer === false) {
+                    console.log("is false")
+                    console.log(value)
+                    const articleTarget = Array.from(document.querySelectorAll(".game-card__image"))
+                    const match = articleTarget.find((item) => value.title === item.alt)
+                    if (match) {
+                        console.log("match")
+                    }
+                }
             }
     })
 })
