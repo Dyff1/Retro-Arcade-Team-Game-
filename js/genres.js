@@ -202,10 +202,12 @@ buttonTargetA.addEventListener("click", (event) => {
                 if (value.isMultiplayer === false) {
                     console.log("is false")
                     console.log(value)
-                    const articleTarget = Array.from(document.querySelectorAll(".game-card__image"))
-                    const match = articleTarget.find((item) => value.title === item.alt)
+                    let articleTarget = document.querySelectorAll(".game-card__image")
+                    let articleTargetArray = Array.from(document.querySelectorAll(".game-card__image"))
+                    let match = articleTargetArray.find((item) => value.title === item.alt)
                     if (match) {
-                        console.log("match")
+                        match.classList.toggle("hidden-element")
+                        console.log(match)
                     }
                 }
             }
