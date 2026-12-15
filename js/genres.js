@@ -1,11 +1,10 @@
-/* 
-check what page in currently because genres js call into all genres
-userchoice is then the genre
-*/
-
 const userChoice = document.querySelector("title").textContent.toLowerCase()
 
 const mainContent = document.querySelector("#main-content");
+
+const buttonTargetA = document.querySelector("#button-a")
+const buttonTargetB = document.querySelector("#button-b")
+const buttonTargetC = document.querySelector("#button-c")
 
 const pageTitle = document.createElement("h2");
 pageTitle.id = "page-title";
@@ -187,3 +186,27 @@ const returnSequel = (sequel) => {
 }
 
 returnGame()
+
+/* 
+filtering sudo
+dynamic load to all 3 genre page
+filter by is multiplayer
+filter by developer
+filter by year, maybe user can write year?
+*/
+
+buttonTargetA.addEventListener("click", (event) => {
+    Object.values(games).forEach((value) => {
+            if (value.genre === userChoice){
+                console.log(value.isMultiplayer)
+            }
+    })
+})
+
+buttonTargetB.addEventListener("click", (event) => {
+    console.log("test")
+})
+
+buttonTargetC.addEventListener("click", (event) => {
+    console.log("test")
+})
