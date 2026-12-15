@@ -229,6 +229,37 @@ p {
     color: var(--lime-moss);
 }
 
+.team-list {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.member-card {
+    border: solid 3px var(--olive-leaf);
+    border-radius: 8px;
+    color: var(--olive-leaf);
+    padding: 12px;
+    text-align: center;
+}
+
+.member-card__avatar {
+    border: solid 3px var(--olive-leaf);
+    border-radius: 8px;
+    image-rendering: pixelated;
+    width: 96px;
+}
+
+.member-card h4 {
+    margin-bottom: 4px;
+}
+
+.member-card ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
 @keyframes pageLoad {
     from {background-color: #000;}
     to {background-color: var(--lime-moss);}
@@ -307,6 +338,6 @@ p {
         padding: 16px;
         position: sticky;
         top: 0;
-        z-index: 1;
+        z-index: 10;
     }
 }
