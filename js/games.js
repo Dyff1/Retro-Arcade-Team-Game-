@@ -21,7 +21,7 @@ const games = [
       { player: "MKB", score: 998650 },
       { player: "PIXELPETRA", score: 587200 }
     ],
-    image: "images/super-mario-bros.jpg",
+    image: "images/super-mario-bros.svg",
     sequel: "Super Mario Bros. 2"
   },
   {
@@ -40,7 +40,7 @@ const games = [
       { player: "KONGQUEEN", score: 1052400 },
       { player: "JUMPMAN", score: 310900 }
     ],
-    image: "images/donkey-kong.jpg",
+    image: "images/donkey-kong.svg",
     sequel: "Donkey Kong Jr."
   },
   {
@@ -59,7 +59,7 @@ const games = [
       { player: "RINGRUNNER", score: 98200 },
       { player: "ROBOTNIK", score: 211000 }
     ],
-    image: "images/sonic-the-hedgehog.jpg",
+    image: "images/sonic-the-hedgehog.svg",
     sequel: "Sonic the Hedgehog 2"
   },
 
@@ -80,7 +80,7 @@ const games = [
       { player: "LASERLISA", score: 15420 },
       { player: "ALIENX", score: 7200 }
     ],
-    image: "images/space-invaders.jpg",
+    image: "images/space-invaders.svg",
     sequel: "Space Invaders Part II"
   },
   {
@@ -99,7 +99,7 @@ const games = [
       { player: "BEEKEEPER", score: 120450 },
       { player: "STARFOX", score: 389000 }
     ],
-    image: "images/galaga.jpg",
+    image: "images/galaga.svg",
     sequel: "Gaplus"
   },
   {
@@ -118,7 +118,7 @@ const games = [
       { player: "HYPERSPACE", score: 131780 },
       { player: "VECTORVIC", score: 76010 }
     ],
-    image: "images/asteroids.jpg",
+    image: "images/asteroids.svg",
     sequel: "Asteroids Deluxe"
   },
 
@@ -139,7 +139,7 @@ const games = [
       { player: "TSPIN", score: 452100 },
       { player: "BLOCKBUSTER", score: 678930 }
     ],
-    image: "images/tetris.jpg",
+    image: "images/tetris.svg",
     sequel: null
   },
   {
@@ -154,7 +154,7 @@ const games = [
     description:
       "In Lemmings a crowd of small green-haired creatures walks blindly forward, straight into traps and off cliffs. The player cannot control them directly, but can give single lemmings skills such as digging, building stairs, blocking or floating with an umbrella. The goal of each level is to guide enough lemmings safely to the exit. The game has no points, only rescued lemmings.",
     highscores: [],
-    image: "images/lemmings.jpg",
+    image: "images/lemmings.svg",
     sequel: "Lemmings 2: The Tribes"
   },
   {
@@ -173,7 +173,7 @@ const games = [
       { player: "POPSTAR", score: 1874200 },
       { player: "COMBOKING", score: 3002100 }
     ],
-    image: "images/puzzle-bobble.jpg",
+    image: "images/puzzle-bobble.svg",
     sequel: "Puzzle Bobble 2"
   }
 ];
