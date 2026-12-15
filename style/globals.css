@@ -81,7 +81,8 @@ h1 {
     "screen screen screen  screen  screen"
     "screen screen screen  screen  screen"
     "buttonA buttonA . . cross"
-    "buttonB buttonB . . cross"
+    "slider-input slider-input . . cross"
+    "slider-output slider-output . . cross"
     "buttonC buttonC . . cross"
     ". . . . .";
 }
@@ -112,8 +113,13 @@ h1 {
     grid-area: buttonA;
 }
 
-#button-b {
-    grid-area: buttonB;
+#slider-input {
+    grid-area: slider-input;
+}
+
+#slider-output {
+    grid-area: slider-output;
+
 }
 
 #button-c {
@@ -274,7 +280,8 @@ p {
     ". screen screen screen screen  screen screen ."
     ". screen screen screen screen  screen screen ."
     "buttonA . . . . . . cross"
-    "buttonB . . . . . . cross"
+    "slider-input . . . . . . cross"
+    "slider-output . . . . . . cross"
     "buttonC . . . . . . cross"
     ". . . . . . . .";
 }

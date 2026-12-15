@@ -3,8 +3,10 @@ const userChoice = document.querySelector("title").textContent.toLowerCase()
 const mainContent = document.querySelector("#main-content");
 
 const buttonTargetA = document.querySelector("#button-a")
-const buttonTargetB = document.querySelector("#button-b")
 const buttonTargetC = document.querySelector("#button-c")
+
+const sliderInput = document.querySelector("#slider-input")
+const sliderOutput = document.querySelector("#slider-output-logic")
 
 const pageTitle = document.createElement("h2");
 pageTitle.id = "page-title";
@@ -194,6 +196,7 @@ filter by is multiplayer
 filter by developer
 filter by year, maybe user can write year?
 */
+
 buttonTargetA.textContent = "Multiplayer?"
 buttonTargetA.addEventListener("click", () => {
     Object.values(games).forEach((value) => {
@@ -213,9 +216,11 @@ buttonTargetA.addEventListener("click", () => {
     })
 })
 
-buttonTargetB.addEventListener("click", (event) => {
-    console.log("test")
-})
+sliderOutput.textContent = sliderInput.value;
+sliderInput.addEventListener("input", (event) => {
+  sliderOutput.textContent = event.target.value;
+});
+
 
 buttonTargetC.addEventListener("click", (event) => {
     console.log("test")
