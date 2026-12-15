@@ -201,8 +201,10 @@ p {
 
 .game-card__image {
     display: block;
+    height: 175px;
     margin: auto;
     max-width: 100%;
+    padding-top: 24px;
 }
 
 .game-card__title,
@@ -267,42 +269,47 @@ p {
 
 @media screen and (min-width: 768px ) {
     .console {
-    align-items: center;
-    background-color: var(--silver);
-    border-top-right-radius: 15px;
-    border-top-left-radius: 15px;
-    border-bottom-left-radius: 15px;
-    border-bottom-right-radius: 50px;
-    height: 90vh;
-    margin: auto;
-    padding: 16px;
-    width: 90%;
-}
+        align-items: center;
+        background-color: var(--silver);
+        border-top-right-radius: 15px;
+        border-top-left-radius: 15px;
+        border-bottom-left-radius: 15px;
+        border-bottom-right-radius: 50px;
+        height: 90vh;
+        margin: auto;
+        padding: 16px;
+        width: 90%;
+    }
     
     #console {
-    display: grid;
-    grid-template-columns: repeat(8, 1fr);
-    grid-template-areas: ". menu . . . . . ."
-    ". screen screen screen screen  screen screen ."
-    ". screen screen screen screen  screen screen ."
-    "buttonA . . . . . . cross"
-    "buttonB . . . . . . cross"
-    "buttonC . . . . . . cross"
-    ". . . . . . . .";
-}
+        display: grid;
+        grid-template-columns: repeat(8, 1fr);
+        grid-template-areas: ". menu . . . . . ."
+        ". screen screen screen screen  screen screen ."
+        ". screen screen screen screen  screen screen ."
+        "buttonA . . . . . . cross"
+        "buttonB . . . . . . cross"
+        "buttonC . . . . . . cross"
+        ". . . . . . . .";
+    }
+    
 }
 
 @media screen and (max-width: 768px) {
     .sidebar {
-    margin-right: 4px;
+        margin-right: 4px;
     }
-
+    
     a {
         font-size: var(--font-size-small);
     }
-
+    
     ol{
         padding: 0 0 0 15px;
+    }
+    
+    .game-card__image {
+        height: 75px;
     }
 }
 
