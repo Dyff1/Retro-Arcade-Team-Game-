@@ -194,7 +194,7 @@ filter by is multiplayer
 filter by developer
 filter by year, maybe user can write year?
 */
-
+buttonTargetA.textContent = "Multiplayer?"
 buttonTargetA.addEventListener("click", (event) => {
     Object.values(games).forEach((value) => {
             if (value.genre === userChoice){
@@ -202,12 +202,11 @@ buttonTargetA.addEventListener("click", (event) => {
                 if (value.isMultiplayer === false) {
                     console.log("is false")
                     console.log(value)
-                    let articleTarget = document.querySelectorAll(".game-card__image")
                     let articleTargetArray = Array.from(document.querySelectorAll(".game-card__image"))
                     let match = articleTargetArray.find((item) => value.title === item.alt)
                     if (match) {
-                        match.classList.toggle("hidden-element")
-                        console.log(match)
+                        match.parentElement.classList.toggle("hidden-element")
+                        console.log(match.parentElement)
                     }
                 }
             }
