@@ -201,10 +201,7 @@ buttonTargetA.textContent = "Multiplayer?"
 buttonTargetA.addEventListener("click", () => {
     Object.values(games).forEach((value) => {
             if (value.genre === userChoice){
-                console.log(value.isMultiplayer)
                 if (value.isMultiplayer === false) {
-                    console.log("is false")
-                    console.log(value)
                     let articleTargetArray = Array.from(document.querySelectorAll(".game-card__image"))
                     let match = articleTargetArray.find((item) => value.title === item.alt)
                     if (match) {
@@ -219,6 +216,15 @@ buttonTargetA.addEventListener("click", () => {
 sliderOutput.textContent = sliderInput.value;
 sliderInput.addEventListener("input", (event) => {
   sliderOutput.textContent = event.target.value;
+  Object.values(games).forEach((value) => {
+    if (value.genre === userChoice) {
+        console.log(value.highscores)
+        for (let i = 0; i < value.highscores.lenght; i++) {
+            console.log(i, value.highscore[i].score)
+        }
+        //if (value.)
+    }
+  })
 });
 
 
