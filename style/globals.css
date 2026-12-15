@@ -223,8 +223,7 @@ a {
 }
 
 .game-card {
-    border: solid 3px var(--olive-leaf);
-    border-radius: 8px;
+    border: solid 3px var(--olive);
     color: var(--olive-leaf);
     padding: 12px;
     overflow-wrap: break-word;
@@ -269,8 +268,7 @@ a {
 }
 
 .member-card {
-    border: solid 3px var(--olive-leaf);
-    border-radius: 8px;
+    border: solid 3px var(--olive);
     color: var(--olive-leaf);
     padding: 12px;
     text-align: center;
@@ -278,7 +276,6 @@ a {
 
 .member-card__avatar {
     border: solid 3px var(--olive-leaf);
-    border-radius: 8px;
     image-rendering: pixelated;
     width: 96px;
 }
@@ -294,7 +291,7 @@ a {
 }
 
 @keyframes pageLoad {
-    from {background-color: #000;}
+    from {background-color: var(--olive-leaf);}
     to {background-color: var(--lime-moss);}
 }
 
