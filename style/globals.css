@@ -75,10 +75,7 @@ h1 {
 .console {
     align-items: center;
     background-color: var(--silver);
-    border-top-right-radius: 15px;
-    border-top-left-radius: 15px;
-    border-bottom-left-radius: 15px;
-    border-bottom-right-radius: 50px;
+    border-radius: 15px 15px 50px 15px;
     height: 90vh;
     margin: auto;
     padding: 16px;
@@ -134,15 +131,12 @@ h1 {
 .screen {
     grid-area: screen;
     margin: auto;
-    border: solid 12px var(--charcoal);
+    border: solid 20px var(--charcoal);
     background-color: var(--lime-moss);
     height: 55vh;
     padding: 16px;
     width: 90%;
-    border-top-right-radius: 15px;
-    border-top-left-radius: 15px;
-    border-bottom-left-radius: 15px;
-    border-bottom-right-radius: 50px;
+    border-radius: 15px 15px 50px 15px;
     animation-name: pageLoad;
     animation-duration: 3s;
     overflow-y: auto;
@@ -300,10 +294,7 @@ a {
     .console {
         align-items: center;
         background-color: var(--silver);
-        border-top-right-radius: 15px;
-        border-top-left-radius: 15px;
-        border-bottom-left-radius: 15px;
-        border-bottom-right-radius: 50px;
+        border-radius: 15px 15px 50px 15px;
         height: 90vh;
         margin: auto;
         padding: 16px;
