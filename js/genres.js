@@ -195,7 +195,7 @@ filter by developer
 filter by year, maybe user can write year?
 */
 buttonTargetA.textContent = "Multiplayer?"
-buttonTargetA.addEventListener("click", (event) => {
+buttonTargetA.addEventListener("click", () => {
     Object.values(games).forEach((value) => {
             if (value.genre === userChoice){
                 console.log(value.isMultiplayer)
