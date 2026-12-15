@@ -11,8 +11,9 @@
     --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
-
     --font-size-small: 0.8rem;
+
+    --border-radius: 15px 15px 50px 15px;
 }
 
 ::selection {
@@ -75,7 +76,7 @@ h1 {
 .console {
     align-items: center;
     background-color: var(--silver);
-    border-radius: 15px 15px 50px 15px;
+    border-radius: var(--border-radius);
     height: 90vh;
     margin: auto;
     padding: 16px;
@@ -136,7 +137,7 @@ h1 {
     height: 55vh;
     padding: 16px;
     width: 90%;
-    border-radius: 15px 15px 50px 15px;
+    border-radius: var(--border-radius);
     animation-name: pageLoad;
     animation-duration: 3s;
     overflow-y: auto;
@@ -294,7 +295,7 @@ a {
     .console {
         align-items: center;
         background-color: var(--silver);
-        border-radius: 15px 15px 50px 15px;
+        border-radius: var(--border-radius);
         height: 90vh;
         margin: auto;
         padding: 16px;
