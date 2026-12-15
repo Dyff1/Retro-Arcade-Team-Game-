@@ -44,23 +44,6 @@ body {
     margin: 0;
 }
 
-.header {
-    margin-top: 15px;
-    margin-bottom: 8px;
-}
-
-h1 {
-    font-size: 1rem;
-    margin: auto;
-    text-align: center;
-
-}
-
-.header__title {
-    color: var(--silver);
-    text-decoration: none;
-}
-
 .console {
     align-items: center;
     background-color: var(--silver);
@@ -184,20 +167,6 @@ p {
     text-align: center;
     text-decoration: none;
     width: 80%;
-}
-
-.footer {
-    height: 15px;
-    text-align: center;
-    padding: 2px;
-}
-
-
-.footer__content {
-    font-family: var(--font-collection);
-    font-size: 0.5rem;
-    text-decoration: none;
-    color: var(--lime-moss);
 }
 
 .page__content {
