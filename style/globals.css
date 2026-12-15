@@ -6,12 +6,23 @@
     --silver: #CDCDCD; /*header + main + footer*/
     --cherry-red: #A4074A; /*cirles*/
     --lime-moss: #95B128; /*screen-bg*/
+    --olive: #758820;
     --olive-leaf: #485414; /*screen-font-color*/
     --purple: #6F5FA8; /*button color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
 
     --font-size-small: 0.8rem;
+}
+
+::selection {
+    background-color: var(--olive-leaf);
+    color: var(--lime-moss);
+}
+
+::moz-selection {
+    background-color: var(--olive-leaf);
+    color: var(--lime-moss); 
 }
 
 .center {
@@ -162,10 +173,17 @@ p {
     gap: 8px;
     float: left;
     margin-right: 24px;
+
 }
 
 .sidebar__link--active {
     font-weight: bold;
+    text-decoration: none;
+}
+
+.sidebar__link--active,
+a {
+    color: var(--olive-leaf);
     text-decoration: none;
 }
 
@@ -175,15 +193,11 @@ p {
 
 .console__button {
     background-color: var(--purple);
-    border: none;
     border-radius: 50px;
     color: white;
-    font-family: var(--font-collection);
     font-size: 0.7rem;
-    padding: 3px;
+    padding: 8px;
     text-align: center;
-    text-decoration: none;
-    width: 80%;
 }
 
 .footer {
@@ -351,9 +365,7 @@ p {
 
     .sidebar--open {
         align-self: start;
-        background-color: var(--lime-moss);
-        border: solid 3px var(--olive-leaf);
-        border-radius: 8px;
+        background-color: var(--olive);
         float: none;
         justify-self: start;
         margin-right: 0;
