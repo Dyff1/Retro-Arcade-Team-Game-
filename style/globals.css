@@ -1,7 +1,7 @@
 :root {
 
     --ink-black: #10121F; /*cross-button*/
-    --deep-navy: #1f245c; /*bg color*/
+    --deep-navy: #1F245C; /*bg color*/
     --charcoal: #565660; /* accent color*/
     --silver: #CDCDCD; /*header + main + footer*/
     --cherry-red: #A4074A; /*cirles*/
@@ -9,6 +9,7 @@
     --olive: #758820;
     --olive-leaf: #485414; /*screen-font-color*/
     --purple: #6F5FA8; /*button color*/
+    --shadow-console: #A7A7A7; /*shadow color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
     --font-size-small: 0.8rem;
@@ -77,6 +78,7 @@ h1 {
     align-items: center;
     background-color: var(--silver);
     border-radius: var(--border-radius);
+    box-shadow: inset -7px -10px var(--shadow-console), 20px 20px 20px #141742;
     height: 90vh;
     margin: auto;
     padding: 16px;
@@ -134,6 +136,7 @@ h1 {
     margin: auto;
     border: solid 20px var(--charcoal);
     background-color: var(--lime-moss);
+    box-shadow: inset 0 0 5px var(--olive-leaf);
     height: 55vh;
     padding: 16px;
     width: 90%;
@@ -188,8 +191,11 @@ a {
 
 .console__button {
     background-color: var(--purple);
+    border: solid 2px var(--purple);
     border-radius: 50px;
+    box-shadow: 3px 3px var(--shadow-console);
     color: white;
+    font-family: inherit;
     font-size: 0.7rem;
     padding: 8px;
     text-align: center;
