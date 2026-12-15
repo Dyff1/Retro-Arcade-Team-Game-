@@ -101,6 +101,7 @@ h1 {
     background-color: var(--silver);
     border: solid 2px var(--charcoal);
     border-radius: 4px;
+    box-shadow: 2px 2px var(--shadow-console);
     color: var(--charcoal);
     font-family: var(--font-collection);
     grid-area: menu;
