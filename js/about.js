@@ -62,7 +62,7 @@ const createMemberCard = (member) => {
   }
 
   const details = document.createElement("p");
-  details.textContent = `"${member.nickName}" - ${member.age} years old`;
+  details.textContent = `"${member.nickName}" - ${member.age} y.o`;
 
   const hobbies = createList("Hobbies", member.hobbies.map((item) => item.hobby));
   const games = createList("Favourite games", member.favGame.map((item) => item.game));
