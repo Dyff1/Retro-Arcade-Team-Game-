@@ -242,6 +242,11 @@ const applyFilters = () => {
     })
 
     noMatchMessage.hidden = shownGames > 0
+
+    selectedIndex = -1
+    pageContent.querySelectorAll(".game-card--selected").forEach((card) => {
+        card.classList.remove("game-card--selected")
+    })
 }
 
 buttonTargetA.textContent = "Multiplayer?"
@@ -282,7 +287,8 @@ enter or the middle of the d-pad opens the game, escape closes it
 
 let selectedIndex = -1;
 
-const getGameButtons = () => [...pageContent.querySelectorAll(".game-card__button")];
+const getGameButtons = () => [...pageContent.querySelectorAll(".game-card__button")]
+    .filter((button) => !button.closest(".game-card").classList.contains("hidden-element"));
 
 const markSelected = (button) => {
     pageContent.querySelectorAll(".game-card--selected").forEach((card) => {
