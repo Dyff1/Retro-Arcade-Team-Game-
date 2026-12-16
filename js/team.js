@@ -10,7 +10,7 @@ const team = [
         ],
         favGame: [
             {game: "Infinity Nikki"},
-            {game: "Kingdom Hearts ll"},
+            {game: "Kingdom Hearts"},
             {game: "Split Fiction"}
         ]
     },
