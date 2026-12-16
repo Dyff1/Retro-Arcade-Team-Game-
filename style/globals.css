@@ -255,6 +255,25 @@ a {
     font: inherit;
 }
 
+.game-card--selected {
+    outline: dashed 2px var(--olive-leaf);
+    outline-offset: -7px;
+}
+
+.game-card--active.game-card--selected {
+    outline-color: var(--lime-moss);
+}
+
+.game-card--selected .game-card__button:focus {
+    outline: none;
+}
+
+.cross__button--on {
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
 .game-card--active,
 .game-card--active p {
     background-color: var(--olive-leaf);
