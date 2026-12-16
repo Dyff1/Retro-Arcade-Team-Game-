@@ -197,38 +197,78 @@ filter by developer
 filter by year, maybe user can write year?
 */
 
-buttonTargetA.textContent = "Multiplayer?"
-buttonTargetA.addEventListener("click", () => {
+let onlyMultiplayer = false
+let minScore = 0
+
+const getTopScore = (game) => {
+    let topScore = 0
+    for (let i = 0; i < game.highscores.length; i++) {
+        if (game.highscores[i].score > topScore) {
+            topScore = game.highscores[i].score
+        }
+    }
+    return topScore
+}
+
+const noMatchMessage = document.createElement("p")
+noMatchMessage.textContent = "No games match the filter."
+noMatchMessage.hidden = true
+pageContent.after(noMatchMessage)
+
+const applyFilters = () => {
+    let shownGames = 0
+
     Object.values(games).forEach((value) => {
-            if (value.genre === userChoice){
-                if (value.isMultiplayer === false) {
-                    let articleTargetArray = Array.from(document.querySelectorAll(".game-card__image"))
-                    let match = articleTargetArray.find((item) => value.title === item.alt)
-                    if (match) {
-                        match.parentElement.classList.toggle("hidden-element")
-                        console.log(match.parentElement)
-                    }
+        if (value.genre === userChoice) {
+            let articleTargetArray = Array.from(document.querySelectorAll(".game-card__image"))
+            let match = articleTargetArray.find((item) => value.title === item.alt)
+            if (match) {
+                const card = match.parentElement
+                const hideMultiplayer = onlyMultiplayer && value.isMultiplayer === false
+                const hideScore = getTopScore(value) < minScore
+                const hide = hideMultiplayer || hideScore
+
+                if (hide && card === activeCard) {
+                    toggleCard(card)
+                }
+
+                card.classList.toggle("hidden-element", hide)
+
+                if (!hide) {
+                    shownGames++
                 }
             }
+        }
     })
+
+    noMatchMessage.hidden = shownGames > 0
+}
+
+buttonTargetA.textContent = "Multiplayer?"
+buttonTargetA.addEventListener("click", () => {
+    onlyMultiplayer = !onlyMultiplayer
+    buttonTargetA.textContent = onlyMultiplayer ? "Show all" : "Multiplayer?"
+    applyFilters()
 })
 
-sliderOutput.textContent = sliderInput.value;
-sliderInput.addEventListener("input", (event) => {
-  sliderOutput.textContent = event.target.value;
-  Object.values(games).forEach((value) => {
-    if (value.genre === userChoice) {
-        console.log(value.highscores.score)
-        console.log(typeof(value.highscores[1].score))
-        for (let i = 0; i < (value.highscores.lenght); i++) {
-            console.log(i)
-            console.log(value.highscore[i].score)
+if (sliderInput) {
+    let highestScore = 0
+    Object.values(games).forEach((value) => {
+        if (value.genre === userChoice && getTopScore(value) > highestScore) {
+            highestScore = getTopScore(value)
         }
-        //if (value.)
-    }
-  })
-});
+    })
 
+    sliderInput.max = highestScore
+    sliderInput.value = 0
+    sliderOutput.textContent = sliderInput.value
+
+    sliderInput.addEventListener("input", (event) => {
+        minScore = Number(event.target.value)
+        sliderOutput.textContent = event.target.value
+        applyFilters()
+    })
+}
 
 buttonTargetC.addEventListener("click", (event) => {
     console.log("test")
