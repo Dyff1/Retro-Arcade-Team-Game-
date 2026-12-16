@@ -1,17 +1,30 @@
 :root {
 
     --ink-black: #10121F; /*cross-button*/
-    --deep-navy: #1f245c; /*bg color*/
+    --deep-navy: #1F245C; /*bg color*/
     --charcoal: #565660; /* accent color*/
     --silver: #CDCDCD; /*header + main + footer*/
     --cherry-red: #A4074A; /*cirles*/
     --lime-moss: #95B128; /*screen-bg*/
+    --olive: #758820;
     --olive-leaf: #485414; /*screen-font-color*/
     --purple: #6F5FA8; /*button color*/
+    --shadow-console: #A7A7A7; /*shadow color*/
 
     --font-collection: "silkscreen", 'Courier New', Courier, monospace;
-
     --font-size-small: 0.8rem;
+
+    --border-radius: 15px 15px 50px 15px;
+}
+
+::selection {
+    background-color: var(--olive-leaf);
+    color: var(--lime-moss);
+}
+
+::moz-selection {
+    background-color: var(--olive-leaf);
+    color: var(--lime-moss); 
 }
 
 .center {
@@ -64,10 +77,8 @@ h1 {
 .console {
     align-items: center;
     background-color: var(--silver);
-    border-top-right-radius: 15px;
-    border-top-left-radius: 15px;
-    border-bottom-left-radius: 15px;
-    border-bottom-right-radius: 50px;
+    border-radius: var(--border-radius);
+    box-shadow: inset -7px -10px var(--shadow-console), 20px 20px 20px #141742;
     height: 90vh;
     margin: auto;
     padding: 16px;
@@ -90,6 +101,7 @@ h1 {
     background-color: var(--silver);
     border: solid 2px var(--charcoal);
     border-radius: 4px;
+    box-shadow: 2px 2px var(--shadow-console);
     color: var(--charcoal);
     font-family: var(--font-collection);
     grid-area: menu;
@@ -123,15 +135,13 @@ h1 {
 .screen {
     grid-area: screen;
     margin: auto;
-    border: solid 12px var(--charcoal);
+    border: solid 20px var(--charcoal);
     background-color: var(--lime-moss);
+    box-shadow: inset 0 0 5px var(--olive-leaf);
     height: 55vh;
     padding: 16px;
     width: 90%;
-    border-top-right-radius: 15px;
-    border-top-left-radius: 15px;
-    border-bottom-left-radius: 15px;
-    border-bottom-right-radius: 50px;
+    border-radius: var(--border-radius);
     animation-name: pageLoad;
     animation-duration: 3s;
     overflow-y: auto;
@@ -162,10 +172,17 @@ p {
     gap: 8px;
     float: left;
     margin-right: 24px;
+
 }
 
 .sidebar__link--active {
     font-weight: bold;
+    text-decoration: none;
+}
+
+.sidebar__link--active,
+a {
+    color: var(--olive-leaf);
     text-decoration: none;
 }
 
@@ -175,15 +192,14 @@ p {
 
 .console__button {
     background-color: var(--purple);
-    border: none;
+    border: solid 2px var(--purple);
     border-radius: 50px;
+    box-shadow: 3px 3px var(--shadow-console);
     color: white;
-    font-family: var(--font-collection);
+    font-family: inherit;
     font-size: 0.7rem;
-    padding: 3px;
+    padding: 8px;
     text-align: center;
-    text-decoration: none;
-    width: 80%;
 }
 
 .footer {
@@ -207,8 +223,7 @@ p {
 }
 
 .game-card {
-    border: solid 3px var(--olive-leaf);
-    border-radius: 8px;
+    border: solid 3px var(--olive);
     color: var(--olive-leaf);
     padding: 12px;
     overflow-wrap: break-word;
@@ -253,8 +268,7 @@ p {
 }
 
 .member-card {
-    border: solid 3px var(--olive-leaf);
-    border-radius: 8px;
+    border: solid 3px var(--olive);
     color: var(--olive-leaf);
     padding: 12px;
     text-align: center;
@@ -262,7 +276,6 @@ p {
 
 .member-card__avatar {
     border: solid 3px var(--olive-leaf);
-    border-radius: 8px;
     image-rendering: pixelated;
     width: 96px;
 }
@@ -278,7 +291,7 @@ p {
 }
 
 @keyframes pageLoad {
-    from {background-color: #000;}
+    from {background-color: var(--olive-leaf);}
     to {background-color: var(--lime-moss);}
 }
 
@@ -286,10 +299,7 @@ p {
     .console {
         align-items: center;
         background-color: var(--silver);
-        border-top-right-radius: 15px;
-        border-top-left-radius: 15px;
-        border-bottom-left-radius: 15px;
-        border-bottom-right-radius: 50px;
+        border-radius: var(--border-radius);
         height: 90vh;
         margin: auto;
         padding: 16px;
@@ -351,9 +361,7 @@ p {
 
     .sidebar--open {
         align-self: start;
-        background-color: var(--lime-moss);
-        border: solid 3px var(--olive-leaf);
-        border-radius: 8px;
+        background-color: var(--olive);
         float: none;
         justify-self: start;
         margin-right: 0;
