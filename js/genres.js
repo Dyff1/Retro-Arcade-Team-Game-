@@ -215,7 +215,13 @@ sliderInput.addEventListener("input", (event) => {
             console.log(i)
             console.log(value.highscores[i].score)
             if (value.highscores[i].score < sliderInput.value) {
-                console.log(`check if ${value.highscores[i].score} is lower than ${sliderInput.value}`)
+                console.log(`${value.highscores[i].score} is lower than ${sliderInput.value}`)
+                let articleTargetArray = Array.from(document.querySelectorAll(".game-card__image"))
+                let match = articleTargetArray.find((item) => value.title === item.alt)
+                if (match) {
+                    match.parentElement.classList.toggle("hidden-element")
+                    console.log(match.parentElement)
+                }
             }
         }
         /* sudo code
