@@ -210,17 +210,20 @@ sliderInput.addEventListener("input", (event) => {
   sliderOutput.textContent = event.target.value;
   Object.values(games).forEach((value) => {
     if (value.genre === userChoice) {
-        console.log(value.highscores.score)
-        console.log(typeof(value.highscores[1].score))
-        for (let i = 0; i < (value.highscores.lenght); i++) {
+        console.log(`Type of value is: ${typeof(value.highscores[1].score)}`)
+        for (let i = 0; i < (value.highscores.length); i++) {
             console.log(i)
-            console.log(value.highscore[i].score)
+            console.log(value.highscores[i].score)
+            if (value.highscores[i].score < sliderInput.value) {
+                console.log(`check if ${value.highscores[i].score} is lower than ${sliderInput.value}`)
+            }
         }
-        //if (value.)
+        /* sudo code
+        if value under filtered score, do not output scores that are under filtered score
+        */
     }
   })
 });
-
 
 buttonTargetC.addEventListener("click", (event) => {
     console.log("test")
