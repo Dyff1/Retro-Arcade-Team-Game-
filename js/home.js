@@ -11,6 +11,14 @@ pageTitle.id = "page-title";
 pageTitle.classList.add("page__title");
 pageTitle.textContent = "Welcome to the Retro Arcade";
 
+const createSummary = () => {
+  const summary = document.createElement("p");
+  summary.id = "home-summary";
+  summary.textContent =
+    "Retro Arcade is a small collection of 9 classic games from 1978 to 1994, split into platformers, puzzle games and shooters.";
+  return summary;
+};
+
 const message = document.createElement("p");
 message.textContent = "Pick a genre to see its games.";
 
@@ -30,4 +38,4 @@ genreLinks.forEach((genre) => {
 });
 
 nav.append(linkList);
-mainContent.append(pageTitle, message, nav);
+mainContent.append(pageTitle, createSummary(), message, nav);

@@ -189,14 +189,6 @@ const returnSequel = (sequel) => {
 
 returnGame()
 
-/* 
-filtering sudo
-dynamic load to all 3 genre page
-filter by is multiplayer
-filter by developer
-filter by year, maybe user can write year?
-*/
-
 buttonTargetA.textContent = "Multiplayer?"
 buttonTargetA.addEventListener("click", () => {
     Object.values(games).forEach((value) => {
@@ -233,3 +225,88 @@ sliderInput.addEventListener("input", (event) => {
 buttonTargetC.addEventListener("click", (event) => {
     console.log("test")
 })
+
+//down below main conflict
+let selectedIndex = -1;
+
+const getGameButtons = () => [...pageContent.querySelectorAll(".game-card__button")];
+
+const markSelected = (button) => {
+    pageContent.querySelectorAll(".game-card--selected").forEach((card) => {
+        card.classList.remove("game-card--selected");
+    });
+    button.closest(".game-card").classList.add("game-card--selected");
+};
+
+const selectGame = (step) => {
+    const buttons = getGameButtons();
+    if (buttons.length === 0) {
+        return;
+    }
+
+    if (selectedIndex === -1) {
+        selectedIndex = step > 0 ? 0 : buttons.length - 1;
+    } else {
+        selectedIndex = (selectedIndex + step + buttons.length) % buttons.length;
+    }
+
+    const button = buttons[selectedIndex];
+    markSelected(button);
+    button.focus({ preventScroll: true });
+    button.closest(".game-card").scrollIntoView({ behavior: "smooth", block: "nearest" });
+};
+
+const pressSelectedGame = () => {
+    if (selectedIndex === -1) {
+        selectGame(1);
+        return;
+    }
+    getGameButtons()[selectedIndex].click();
+};
+
+pageContent.addEventListener("focusin", (event) => {
+    const buttons = getGameButtons();
+    const index = buttons.indexOf(event.target);
+    if (index !== -1) {
+        selectedIndex = index;
+        markSelected(event.target);
+    }
+});
+
+document.addEventListener("keydown", (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey) {
+        return;
+    }
+
+    if (event.key === "ArrowDown" || event.key === "ArrowRight") {
+        event.preventDefault();
+        selectGame(1);
+    } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
+        event.preventDefault();
+        selectGame(-1);
+    } else if (event.key === "Escape" && activeCard) {
+        toggleCard(activeCard);
+    }
+});
+
+const dPad = document.querySelector(".cross__button");
+
+if (dPad) {
+    dPad.classList.add("cross__button--on");
+    dPad.alt = "D-pad: up and down move between games, the middle opens one";
+
+    dPad.addEventListener("click", (event) => {
+        const box = dPad.getBoundingClientRect();
+        const x = event.clientX - box.left - box.width / 2;
+        const y = event.clientY - box.top - box.height / 2;
+
+        if (Math.abs(x) < box.width / 6 && Math.abs(y) < box.height / 6) {
+            pressSelectedGame();
+        } else if (Math.abs(y) > Math.abs(x)) {
+            selectGame(y > 0 ? 1 : -1);
+        } else {
+            selectGame(x > 0 ? 1 : -1);
+        }
+    });
+}
+
