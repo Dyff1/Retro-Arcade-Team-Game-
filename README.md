@@ -1,3 +1,9 @@
+Eetu
+Sydney
+Fatima
+Maximilian
+Henric
+
 Retro-Arcade-Team-Game-
 Tech Stack
 
