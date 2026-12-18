@@ -166,6 +166,10 @@ p {
     display: none;
 }
 
+.hidden {
+    display: none;
+}
+
 .sidebar--open {
     display: flex;
     flex-direction: column;
