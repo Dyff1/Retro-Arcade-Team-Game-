@@ -48,30 +48,13 @@
 }
 
 html {
-    height: 100vh
+    height: 100vh;
 }
 
 body {
     background-color: var(--deep-navy);
     font-family: "silkscreen", 'Courier New', Courier, monospace;
     margin: 0;
-}
-
-.header {
-    margin-top: 15px;
-    margin-bottom: 8px;
-}
-
-h1 {
-    font-size: 1rem;
-    margin: auto;
-    text-align: center;
-
-}
-
-.header__title {
-    color: var(--silver);
-    text-decoration: none;
 }
 
 .console {
@@ -204,20 +187,6 @@ a {
     font-size: 0.7rem;
     padding: 8px;
     text-align: center;
-}
-
-.footer {
-    height: 15px;
-    text-align: center;
-    padding: 2px;
-}
-
-
-.footer__content {
-    font-family: var(--font-collection);
-    font-size: 0.5rem;
-    text-decoration: none;
-    color: var(--lime-moss);
 }
 
 .page__content {
